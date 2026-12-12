@@ -378,7 +378,8 @@ const sidebars = {
       type: 'category',
       label: 'Raid 101 FAQ',
       items: [
-        {type: "doc", id: "raid101/intro", label: "Introduction to Raid 101"}
+        {type: "doc", id: "raid101/intro", label: "Introduction to Raid 101"},
+        {type: "doc", id: "raid101/tomestone_checking", label: "Tomestone Passport Checking"}
       ]
     },
     {
